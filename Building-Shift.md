@@ -5,7 +5,7 @@ Assuming installing into a non privileged user account using the bash shell and 
 
 ## Install dependancies
 
-`$ sudo apt-get install git wget`
+    `$ sudo apt-get install git wget`
 
 ### Golang
 
@@ -13,11 +13,9 @@ Install golang and ensure environment variables need for GO are set.
 
 * [Installation instructions](https://golang.org/doc/install) at golang.org
 
-`$ cd `
-
-`$ wget https://storage.googleapis.com/golang/go1.6.2.linux-amd64.tar.gz`
-
-`$ tar zxvf go1.6.2.linux-amd64.tar.gz`
+    `$ cd `
+    `$ wget https://storage.googleapis.com/golang/go1.6.2.linux-amd64.tar.gz`
+    `$ tar zxvf go1.6.2.linux-amd64.tar.gz`
 
 `$ export PATH="$HOME/go/bin:$PATH"`
 
