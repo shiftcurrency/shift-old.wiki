@@ -51,7 +51,7 @@ Or add this bit to the end of your `.profile`
 
 ## Running gshift
 
-`$ gshift `
+`$ gshift`
 `I0522 04:36:28.022469   12444 flags.go:425] WARNING: No shiftbase set and no accounts found as default`
 `I0522 04:36:28.022639   12444 database.go:71] Alloted 16MB cache to /home/shift/.gshift/chaindata`
 `I0522 04:36:28.026500   12444 database.go:71] Alloted 16MB cache to /home/shift/.gshift/dapp`
