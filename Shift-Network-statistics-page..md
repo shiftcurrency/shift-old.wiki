@@ -3,7 +3,8 @@ Note that these node do not represent state of the whole Shift network.
 
 ## Installation summary
 
-Requiremoents.
+Requirements.
+
 1. Gshift (CLI wallet) 
 1. Node JS
 1. NPM
