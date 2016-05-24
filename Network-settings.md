@@ -1,5 +1,4 @@
 ### Network settings
-(To a new page soon as it applies to other installation methods) 
 
 * Port 53900 (TCP and UDP) p2p protocol is used to connect the shift nodes together. 
 
