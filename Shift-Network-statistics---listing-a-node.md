@@ -1,5 +1,5 @@
 Some Shift nodes run extra software that submits information to the [Shift statistics page.](http://stats.shiftnrg.org/) 
-Note that these node do not represent state of the whole Shift network.
+Note that this page do not represent state of the whole Shift network.
 
 ## Installation summary
 
